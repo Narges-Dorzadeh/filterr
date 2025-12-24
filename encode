@@ -1,0 +1,6 @@
+def encode(b):
+
+    code= b.encode("utf-8")
+    return code
+
+print(encode("چطوری"))
